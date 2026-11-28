@@ -119,8 +119,6 @@
 			yAFsHjArC0DkAEAOAOQAQA4A5ABADoBm/D+OtzeKUpSzfwAAAABJ
 			RU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -128,11 +126,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Phone</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.phone</string>
+			<string>com.nathan.foresttheme3.core.phone</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>89F1F2E1-DB06-423D-A20A-E31572547CED</string>
+			<string>4F44F454-E39A-4829-AA5D-EF9BAECC641C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -240,8 +238,6 @@
 			kAMAOQCQAwA5AJADADkAkAMAOQCQAwBADgDkAEAOYAH5H87jyEbN
 			KtH2AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -249,11 +245,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Messages</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.messages</string>
+			<string>com.nathan.foresttheme3.core.messages</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>64A53006-6EFE-49A0-B0C7-09580949BE64</string>
+			<string>D30809CA-73A4-44CF-B4ED-C584A9AD1C91</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -398,8 +394,6 @@
 			ykJLFoDIAYAcAMgBgBwAyAGAHECONWVhVBaAyAGAHADIAYAcAMgB
 			gBxAbvH/bqqQrGOPnmIAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -407,11 +401,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Safari</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.safari</string>
+			<string>com.nathan.foresttheme3.core.safari</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B56FEE5E-4DE4-4141-9418-494F40BB1BE0</string>
+			<string>9CDAAF01-D6B2-4D75-B89C-3959143FFACA</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -510,8 +504,6 @@
 			gBwAcgDvgVlZgJoDQA4AOQDkAJADQA7gZ/wP1yyfFZM2A74AAAAA
 			SUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -519,17 +511,17 @@
 			<key>PayloadDisplayName</key>
 			<string>Camera</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.camera</string>
+			<string>com.nathan.foresttheme3.core.camera</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B6EF9D48-DA57-437C-A31D-57E2191EFDBE</string>
+			<string>A842DA5F-A43B-4FAA-A8D5-478D242D5978</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>camera://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Camera</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -615,8 +607,6 @@
 			AOQAkANADgAgB4AcAHKAj4hKCls3AEQOADkA5ACQA0AOACAHgBwA
 			cgDIASAHgBwAcgDIAcqW/wFEymq0JaIwYwAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -624,11 +614,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Photos</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.photos</string>
+			<string>com.nathan.foresttheme3.core.photos</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>54240CCE-6403-425C-9F4F-A3F4ED8DF281</string>
+			<string>C2163C63-B933-48B1-B607-C63F42755250</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -789,8 +779,6 @@
 			AJADAOQAADkAYMoCQHIAgBwAIAcAAOQAADkAQA4AmLIAkBwAIAcA
 			yAEAcgCAHAAgBwDwBf4frIyK/h0brhMAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -798,11 +786,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Settings</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.settings</string>
+			<string>com.nathan.foresttheme3.core.settings</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8000C3BD-52BB-4DC1-B289-23B109D8A1E0</string>
+			<string>C185688E-012A-4477-9743-4721B44A8C40</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -935,8 +923,6 @@
 			DhDAAQI4QAAHCARwgAAOEMABenSCXVkQjBwggAMEcIAADhDAAQI4
 			QB6m/wUGGNfMpOXEggAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -944,11 +930,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Maps</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.maps</string>
+			<string>com.nathan.foresttheme3.core.maps</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>E22098BE-3680-4F54-9FE9-9AF7245A7D7A</string>
+			<string>9800808F-3166-404D-B2F5-F0F08CF724E6</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1012,8 +998,6 @@
 			WSpZIHMAcgByAHIAcgBygMFKWXZlgcwByAHIAcgByAHIAcbibwCp
 			OlhnnAf5AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1021,11 +1005,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Calendar</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.calendar</string>
+			<string>com.nathan.foresttheme3.core.calendar</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8936016B-4D35-4797-BA30-37BF1206317B</string>
+			<string>5006014C-4DA3-485E-A250-71C0DE0B5054</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1146,8 +1130,6 @@
 			WZhgDEDOAYAcAMgBgBwAyAGAHADIAYAcAMgBgBwAAHIAIAcAcgBL
 			yP8DO7fdsQPumK4AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1155,11 +1137,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Clock</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.clock</string>
+			<string>com.nathan.foresttheme3.core.clock</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>AA4835BF-A12B-4A99-949D-BF1E2A148724</string>
+			<string>C5F8CA03-C18B-410F-B798-077F6026BCDE</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1257,8 +1239,6 @@
 			AOQAkANADgA5AOQAkANADgA5AIAcAHIAyAGeHBiVBYgcAHIAyAEg
 			B4AcAHIAnvFfawFQcxQfHEsAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1266,11 +1246,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Weather</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.weather</string>
+			<string>com.nathan.foresttheme3.core.weather</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>68CC3488-5ADC-43FD-8317-CF64E8E02D9A</string>
+			<string>2C6B40B2-E34A-4778-B27E-FAB73FFA2D5F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1330,8 +1310,6 @@
 			yAHIAcgByAGAHIAcgBxQQTTBP4UJRA5ADkAOQA5ADkAOAOQA5ADk
 			AOQA5ADkAOQAufkH/uI7IUs38YwAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1339,11 +1317,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Notes</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.notes</string>
+			<string>com.nathan.foresttheme3.core.notes</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1AA6FA60-8A00-4FDE-BAF1-2E85783D01B0</string>
+			<string>290ACFCC-3E4D-4607-9283-9F70D77994A2</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1412,8 +1390,6 @@
 			sKqKXVmAzAEgB4AcAHIAyAEgB4AcAHIAyAEgBwCQA0AOADnAofEP
 			lu+KRVKxoT8AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1421,11 +1397,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Reminders</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.reminders</string>
+			<string>com.nathan.foresttheme3.core.reminders</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5B785324-9E31-40B0-836E-4EC7D45A1FE1</string>
+			<string>2CAB5D0A-FD75-4AC8-B946-D5DB4BB01260</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1493,8 +1469,6 @@
 			HIAcgByAHIAcgByAHIAcAMgByAHIAUvI/wEMvg7i36KVZQAAAABJ
 			RU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1502,11 +1476,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Mail</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.mail</string>
+			<string>com.nathan.foresttheme3.core.mail</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>4E123828-7A61-40DB-AC80-67B477E88E56</string>
+			<string>F0A01A2B-4FA1-47E3-8594-3DB67F7E7CA7</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1656,8 +1630,6 @@
 			4gBAHACIAwBxACAOAABxACAOAMQBMAfsygIwcgAgDgDEAYA4ABAH
 			AOIAAoz/B7nAfQ33jh/4AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1665,11 +1637,11 @@
 			<key>PayloadDisplayName</key>
 			<string>App Store</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.app-store</string>
+			<string>com.nathan.foresttheme3.core.app-store</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D5620245-DFF1-4899-9890-84D72A9FFAB4</string>
+			<string>94DC5BEE-9F80-4BAC-8CBB-D7309DE477FC</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1758,8 +1730,6 @@
 			ZFgqi1VZgJYDQA4AOQDkAJADQA6QWfwPWcJ+sjIkFR0AAAAASUVO
 			RK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1767,11 +1737,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Music</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.music</string>
+			<string>com.nathan.foresttheme3.core.music</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F165B40D-D2CB-4941-8FB0-EE3509BF445D</string>
+			<string>D2BEEA46-18D2-4C53-84F7-6F82B7A7AD05</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1845,8 +1815,6 @@
 			kAWoHAByAMgBIAeAHABygEiLsrgrC1A5AOQAkANADgA5AOQAiLIA
 			lQNADgA5AIAcAHIAyAEOjv8Bqgx3eQeyscEAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1854,17 +1822,17 @@
 			<key>PayloadDisplayName</key>
 			<string>FaceTime</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.facetime</string>
+			<string>com.nathan.foresttheme3.core.facetime</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5AC64BF2-85CB-4C96-B32A-6F6F7EB4D464</string>
+			<string>B76BF6B1-F399-4670-96DB-CC3AF66EFA1A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>facetime://</string>
+			<string>shortcuts://run-shortcut?name=Open%20FaceTime</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -1949,8 +1917,6 @@
 			IAeAHIA8MCsLEDkA5ACQA0AOADkA5ACE8W+lNZ6KMc5SJQAAAABJ
 			RU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1958,17 +1924,17 @@
 			<key>PayloadDisplayName</key>
 			<string>Contacts</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.contacts</string>
+			<string>com.nathan.foresttheme3.core.contacts</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>902DD32E-A9A1-4730-A00D-FEF631610A61</string>
+			<string>C3DEA24F-B22F-4DD6-ADC5-90A266A70282</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>contact://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Contacts</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -2046,8 +2012,6 @@
 			IAeAHAByAMgBAOQAkANADjCP/AeVy4cs+XKAeQAAAABJRU5ErkJg
 			gg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2055,17 +2019,17 @@
 			<key>PayloadDisplayName</key>
 			<string>Calculator</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.calculator</string>
+			<string>com.nathan.foresttheme3.core.calculator</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B645C384-CA25-4D62-A911-E4E4F30D70EC</string>
+			<string>B84F1901-F07A-44CF-96DE-88B8D7075090</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>calc://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Calculator</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -2170,8 +2134,6 @@
 			kAMAOQCOdWWhJwtA5ABADgDkAEAOAOQAQA6AY11ZmJUFIHIAIAcA
 			cgAgBwByACAHwC3+C2/bSy0s0h2LAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2179,11 +2141,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Health</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.health</string>
+			<string>com.nathan.foresttheme3.core.health</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>722782BA-7115-460C-ADC1-F12B291F6AC8</string>
+			<string>E2868683-14A4-4393-A93D-C80DEEEE6862</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2243,8 +2205,6 @@
 			QA5ADkAOAOQA5ADkgMmDVVkgcwByAHIAcgByAHKAxvgb4AOvioDp
 			3XoAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2252,11 +2212,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Files</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.files</string>
+			<string>com.nathan.foresttheme3.core.files</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9BBBE2D5-8B09-465B-8977-8CFA5394F3E5</string>
+			<string>6B2AF1E4-038A-42F7-8372-7EFA485F7189</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2322,8 +2282,6 @@
 			DkAOQA4A5ADkAOSAFqI17iUNQOQA5ADkAOQA5ADkAOQA5ADkAOQA
 			5ABADkAOaBr/Ar581dh0ted6AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2331,11 +2289,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Wallet</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.wallet</string>
+			<string>com.nathan.foresttheme3.core.wallet</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9C20835D-AA40-4619-A072-6D296E1346A7</string>
+			<string>314CBC54-A63A-4E47-810E-6822C3DD094F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2483,8 +2441,6 @@
 			kBwAIAcAyAEAADkAQA4AkAMApiwAJAcAyAEAcgCAHAAgBwDIAQD8
 			gP8DMh/NrqrivtEAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2492,11 +2448,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Podcasts</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.podcasts</string>
+			<string>com.nathan.foresttheme3.core.podcasts</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>15A56C9C-3730-4850-93BF-730D8FF7CD02</string>
+			<string>1ABBBF2E-E20D-4CA2-B509-2A1A4C5775EB</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2577,8 +2533,6 @@
 			A0AOADlA8cCqLEDlAJADQA4AOQDkAJADVBn/A0q97jlju7C8AAAA
 			AElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2586,11 +2540,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Books</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.books</string>
+			<string>com.nathan.foresttheme3.core.books</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>DAB789C1-DF9C-4D2F-9618-873726973114</string>
+			<string>B81F44F7-7BEF-411F-B003-35A5B786B93E</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2657,8 +2611,6 @@
 			xlJZRmWByAHIAcgByAHIAcgB2uI7bGpyt+lt/a4AAAAASUVORK5C
 			YII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2666,11 +2618,11 @@
 			<key>PayloadDisplayName</key>
 			<string>News</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.news</string>
+			<string>com.nathan.foresttheme3.core.news</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>A88B7C03-98DA-463C-9451-D952EB280B2C</string>
+			<string>5EF94149-CBA4-43BA-B40D-61C714F8F96D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2762,8 +2714,6 @@
 			OQDkAJADQA4QYl1ZLDAGiBwAcgDIASAHgBwAcgDIASAHgBwAcgAA
 			OQDkAJAD+JH/AZu40eTNCzqDAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2771,11 +2721,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Find My</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.find-my</string>
+			<string>com.nathan.foresttheme3.core.find-my</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>536E09FB-705E-47E4-993F-04703ED650A1</string>
+			<string>D1B366DB-CF1F-4CE7-BA62-12ABAC82F558</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2855,8 +2805,6 @@
 			IOBAoQtXZRFGDgQcCDgQcCDgQMCBGOt/r7+mim+t3kMAAAAASUVO
 			RK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2864,11 +2812,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Shortcuts</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.shortcuts</string>
+			<string>com.nathan.foresttheme3.core.shortcuts</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>E7D51632-49D6-49DA-873A-1DA6CE33B110</string>
+			<string>BD172FF4-A2F4-426B-880E-47E3BF60A123</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2958,8 +2906,6 @@
 			yAEA5ACQA0AOADkA5ACQA0AOADkA5ACQA1xr/gvormciciAzaAAA
 			AABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2967,11 +2913,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Translate</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.translate</string>
+			<string>com.nathan.foresttheme3.core.translate</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>58527633-77B9-4B7A-AC00-F08E807EFD02</string>
+			<string>0264F497-A744-4AF3-A20E-364B1F5CCF01</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3032,8 +2978,6 @@
 			BA4CB4GDjjBdLMZVWWLkIHAQOAgcBA4CB4GDwEHgIHAQgYPAQeCg
 			I+s/wb9zeCkZREAAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3041,11 +2985,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Freeform</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.freeform</string>
+			<string>com.nathan.foresttheme3.core.freeform</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>6F117AC6-EFD6-4DCE-B2EE-6A1D5C6EC209</string>
+			<string>FC2C8E9C-4E33-41D9-BDDC-7CE2ED834665</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3148,8 +3092,6 @@
 			OJbKYoExQMsBIAeAHAByAMgBIAeAHAByAMgBIAcAkANADgA5wGPk
 			f1Y2vQ0r/EowAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3157,11 +3099,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Voice Memos</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.voice-memos</string>
+			<string>com.nathan.foresttheme3.core.voice-memos</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>80A4ABE3-7165-4CA9-9D41-4A9AE8719B26</string>
+			<string>BBE38FDC-9B3D-49BE-8806-897DBE0D46F2</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3236,8 +3178,6 @@
 			IAeAHAByAMgBAOQAkANADpA+sCsLkDkA5ACQA0AOADkA5ACM8V+2
 			7xJPVyfgbgAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3245,17 +3185,17 @@
 			<key>PayloadDisplayName</key>
 			<string>Home</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.home</string>
+			<string>com.nathan.foresttheme3.core.home</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>6FC48E30-10EA-42E1-A7BB-105C77B1C859</string>
+			<string>F4199240-0108-48C2-8859-7B0B3AD4D374</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>x-hm://</string>
+			<string>com.apple.home://</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -3314,8 +3254,6 @@
 			ApEDkAOQA5ADkAOQA7qslWVXFogcgByAHIAcgByAHNBd/Af4Nbv7
 			XvXs8gAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3323,11 +3261,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Fitness</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.fitness</string>
+			<string>com.nathan.foresttheme3.core.fitness</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2ABFD680-34D5-4ED3-8A27-B7960A289FF7</string>
+			<string>849687A8-279E-4F10-B612-49CE13F7CE6F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3397,8 +3335,6 @@
 			SyMLRA5ADkAOQA5ADkAO0Fsry1lZIHIAcgByAHIAcgByAK0sEDkA
 			OQA5AJADkAOQA2aP/wG5PZ/r1C37JQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3406,11 +3342,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Stocks</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.stocks</string>
+			<string>com.nathan.foresttheme3.core.stocks</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BC134251-CF77-4E6A-B89D-D1E0879ACAF2</string>
+			<string>2DF3F968-4A7A-43BF-984F-C5ED1DA1C11C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3471,8 +3407,6 @@
 			gMWDVVkgcwByAHIAcgByAHKAYPwD2OQpOhhA9bkAAAAASUVORK5C
 			YII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3480,11 +3414,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Journal</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.journal</string>
+			<string>com.nathan.foresttheme3.core.journal</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1E2ABA8B-15F5-46C4-A42D-857A645A1034</string>
+			<string>F19BC681-473B-4AB9-8407-22B2C03A5BBB</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3578,8 +3512,6 @@
 			B4AcAHIAkXVlkWAMEDkA5ACQA0AOADkA5ACQA0AOADkA5AAAcgDI
 			ASAH8CP/AywdL0E8c4qsAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3587,11 +3519,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Passwords</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.passwords</string>
+			<string>com.nathan.foresttheme3.core.passwords</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>60D102D0-61B1-4BC6-AA3B-D9DCEBE43812</string>
+			<string>FA6FE060-F2B2-4C9D-9CF4-A10B5D923A5E</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3647,8 +3579,6 @@
 			5ADkAOQA5ADkgBorZalkgcwByAHIAcgByAHIATVWyrIrC2QOQA5A
 			DkAOQA5ADqgt/gOPZeUzpvAttAAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3656,11 +3586,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Measure</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.measure</string>
+			<string>com.nathan.foresttheme3.core.measure</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7064651A-3119-4155-B486-2191832AB053</string>
+			<string>8E2E680C-A52E-4FB6-ADAB-DC8E30A655A5</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3769,8 +3699,6 @@
 			DgDkAEAOAOQAQA4A5ABADgDkAEAOAAA5AJADADmAlQNGZQFoOQCQ
 			AwA5AJADADkAkAOgGf8D/TM0nY3XjUEAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3778,11 +3706,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Tips</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.tips</string>
+			<string>com.nathan.foresttheme3.core.tips</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>A7D76B37-1312-461F-9155-8BFC7BC40417</string>
+			<string>DDCE65AA-20D5-40E5-8A7B-BAF120D4E64C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3905,8 +3833,6 @@
 			AjhAAAcI4AABHCCAAwRwgBpTfwXgJzXrdZ5icAAAAABJRU5ErkJg
 			gg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3914,11 +3840,11 @@
 			<key>PayloadDisplayName</key>
 			<string>iTunes Store</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.itunes-store</string>
+			<string>com.nathan.foresttheme3.core.itunes-store</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C78178C8-0A98-4DE0-9DFB-064476E15B92</string>
+			<string>B0261B75-685D-4360-865F-F86665D975FB</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -3988,8 +3914,6 @@
 			IAeAHABADgA5AOQAKGUBMgeAHAByAMgBIAeAHADc4y9wSvIA1qp7
 			aAAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -3997,11 +3921,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Watch</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.watch</string>
+			<string>com.nathan.foresttheme3.core.watch</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F14507A3-DCE4-4501-B4FF-4642D1F9BD86</string>
+			<string>217A6F4B-4EC7-4E64-A024-5DFA2D603A9D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4155,8 +4079,6 @@
 			DgDEAYA4gOUDZmUB6DkAEAcA4gBAHACIAwBxAA7GfwM6R1ENzeuP
 			sQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4164,11 +4086,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Google</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.google</string>
+			<string>com.nathan.foresttheme3.core.google</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>20DDB1B9-5626-41A7-B607-75CE4D90497C</string>
+			<string>AD4D23E1-C389-4938-BB4C-DB2AE36A7CC0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4320,8 +4242,6 @@
 			BUsWAJIDAOQAADkAQA4AkAMA5ABEmCkLq7IAkBwAIAcAyAEAcgCA
 			HAAgByCy8L/BOvUUJ8uYqQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4329,11 +4249,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Chrome</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.chrome</string>
+			<string>com.nathan.foresttheme3.core.chrome</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>911CF2B2-3CDB-40E4-BDFB-E5E3AC1D43FB</string>
+			<string>5FF0B13A-96E2-4E30-BD6E-9A824F7C9020</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4480,8 +4400,6 @@
 			ACAOAMQBgDgAEAcAgDgAEAcA4gAWkf8HJAwgqsAUf04AAAAASUVO
 			RK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4489,11 +4407,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Google Maps</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.google-maps</string>
+			<string>com.nathan.foresttheme3.core.google-maps</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>38A8DAB8-007C-4178-803C-82EDEBCB0B0B</string>
+			<string>B7ECE813-ABBD-48CE-ABF7-6152103E2E56</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4612,8 +4530,6 @@
 			BwByACAHAHIAIAcAcgAAyAGAHADIAYQPmJUFoOQAQA4A5ABADgDk
 			AEAOgGb8H3GupJE2hhGNAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4621,11 +4537,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Google Photos</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.google-photos</string>
+			<string>com.nathan.foresttheme3.core.google-photos</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8EBBACF8-AB40-46F6-B704-BAE21607DCB6</string>
+			<string>2AB90771-21F5-41CF-9863-3F1133669B79</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4715,8 +4631,6 @@
 			Ig48rBsgcgDIASAHgBwAcgDIASAHgBwAcgDIAQDkAJADQA6wi/wf
 			9yKfurrd8D8AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4724,11 +4638,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Google Calendar</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.google-calendar</string>
+			<string>com.nathan.foresttheme3.core.google-calendar</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8534DB8F-6630-4A62-AF57-A7D7B25900AE</string>
+			<string>F75678DB-1413-4FFB-BA20-6895BC4EA09D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4813,8 +4727,6 @@
 			ASAHgBwAcgDIASAHgBwAQA4AOUD0/A/eCDTeohfR0wAAAABJRU5E
 			rkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4822,11 +4734,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Gmail</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.gmail</string>
+			<string>com.nathan.foresttheme3.core.gmail</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>FD8C82DB-55CF-4784-BBA9-6B65C8265EBA</string>
+			<string>2364BC55-DB0B-421F-9B82-9C9DB4867235</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -4920,8 +4832,6 @@
 			A0AOADkA5ACQA0AOADkA5ACQAwDIASAHgBxgAvk/h4vEffgbA+YA
 			AAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -4929,11 +4839,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Proton Mail</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.proton-mail</string>
+			<string>com.nathan.foresttheme3.core.proton-mail</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7FFEA07E-190A-4DA4-B567-6D6190A00557</string>
+			<string>CC1894AF-B561-493B-A9B8-FEE7F5293007</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -5074,8 +4984,6 @@
 			AA4QwAECOEAABwjgAAEcIIADBHCAQAAHCOAAARyg5ydYlQVB5AAB
 			HCCAAwRwgAAOEMABcpn+H36pcLxDSgiZAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -5083,11 +4991,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Proton VPN</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.proton-vpn</string>
+			<string>com.nathan.foresttheme3.core.proton-vpn</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>DACB8C35-1E93-44A6-9585-E24520D6F745</string>
+			<string>3DCFF28A-B364-4920-918C-7951C916B5FE</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -5210,8 +5118,6 @@
 			AwI4IDKbysJZWQhUDgjggAAOCOCAAA4I4IDIK/8PfW2gynJmo7oA
 			AAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -5219,11 +5125,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Proton Pass</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.proton-pass</string>
+			<string>com.nathan.foresttheme3.core.proton-pass</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D62AA7A8-FF68-4EBC-9436-BD6ED78D3379</string>
+			<string>EE2713D4-0AD5-4879-96D9-AD946D8C0D72</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -5338,8 +5244,6 @@
 			AYAcAISyANQcAMgBgBwAAHIAIAcAcgAPjz8DpMW0Vcjtar8AAAAA
 			SUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -5347,11 +5251,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Tesla</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.core.tesla</string>
+			<string>com.nathan.foresttheme3.core.tesla</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>4DD806D3-D13A-4D0B-87FF-C3742EA9D72A</string>
+			<string>404E4019-5522-4B0B-B2DE-7A9AC74B9D3D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -5363,9 +5267,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: Core</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme 2 - Core</string>
+	<string>Forest Theme 3 - Core</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme2.core</string>
+	<string>com.nathan.foresttheme3.core</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -5373,7 +5277,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>24969179-DFB9-4186-AE72-875CEC279E18</string>
+	<string>A398D8D4-4A41-4A00-AEE3-2FAF33D2CCB2</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

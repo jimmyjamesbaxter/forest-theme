@@ -91,8 +91,6 @@
 			OKAzlNfdJ0xAiBwQ4IAABwQ4IMABAQ4IcECAA4IABwQ4IMABAQ4I
 			cEDnrP8DGTEiOAGXkKsAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -100,11 +98,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Wise</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.wise</string>
+			<string>com.nathan.foresttheme3.money.wise</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B1056D61-C5A8-4485-82BA-23CA476CA97B</string>
+			<string>9E81AFD0-455D-45A9-B402-13D59C3280B8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -190,8 +188,6 @@
 			5ACQA0AOACAHgBwAcoAzRJXuWF2AyAEgB4AcAHIAyAEgB4AcAEAO
 			ADkA5ACQA0AOADmATPwfysVDjL1TdcUAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -199,11 +195,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Revolut</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.revolut</string>
+			<string>com.nathan.foresttheme3.money.revolut</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>ECA62823-211F-4661-8373-B9BDA398B009</string>
+			<string>2ADFA648-29F6-42CF-8247-B6EF8B8F796D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -323,8 +319,6 @@
 			WQDLASAOAHEAiANAHADiAM0WyuIFYwDLASAOAHEAiANAHADiABAH
 			gDgAxAEgDgAgDgBxAIgDNJD/AnmBfizk/qjfAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -332,11 +326,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Venmo</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.venmo</string>
+			<string>com.nathan.foresttheme3.money.venmo</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EBB6DF42-DDE9-45AA-886B-937E8B154DD5</string>
+			<string>7B5CFC1D-CA58-4F3C-B8BB-B3A09D290B68</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -485,8 +479,6 @@
 			AMgBPD1gVRaAlgMAOQCQAwA5AJADADkAkvF/6Bj32rY6hhYAAAAA
 			SUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -494,11 +486,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Cash App</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.cash-app</string>
+			<string>com.nathan.foresttheme3.money.cash-app</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B46DD4F2-A4D6-4A02-B9D2-3F8CA5403407</string>
+			<string>9ABD8DB7-8E92-44BD-8C9F-BE7C2E9A9C59</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -602,8 +594,6 @@
 			iczKYlUWwsgBAQ4IcECAAwIcEOCAxKX/AxGjOlpuFMFlAAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -611,11 +601,11 @@
 			<key>PayloadDisplayName</key>
 			<string>PayPal</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.paypal</string>
+			<string>com.nathan.foresttheme3.money.paypal</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BA25D78D-100B-4A77-B8F3-701667DF4E19</string>
+			<string>177CC043-A60F-4C8F-8636-99C21B954BD2</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -695,8 +685,6 @@
 			QA4gWimLWVmAyAEgB4AcAHIAyAEgB0ApCxA5AOQAkAMAyAEgB4Ac
 			IHT8G72rS8Hw9Hf6AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -704,11 +692,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Zelle</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.zelle</string>
+			<string>com.nathan.foresttheme3.money.zelle</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>ABE748A2-ED5A-496A-B2BD-DBFC5EEEAB5D</string>
+			<string>12B3EE6B-F3E5-4D7D-A120-F1D430E64FF8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -797,8 +785,6 @@
 			DgA5AOQAkANADgA5AIAcAHIAyAE6DqzKAkQOADkA5ACQA0AOADmA
 			Z/wXqgDpGHsBJB4AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -806,11 +792,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Chase</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.chase</string>
+			<string>com.nathan.foresttheme3.money.chase</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1BA9233E-C392-41D7-9C00-F4BE172126F9</string>
+			<string>CA32CA1D-856A-462E-BA77-A953BEC2E7F4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -961,8 +947,6 @@
 			ARwggAMEcIAADhDAAQI4QAAHCOAAARwgEMABAjhAAAfoGvV/Nc4V
 			yUe0raAAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -970,11 +954,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Bank of America</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.bank-of-america</string>
+			<string>com.nathan.foresttheme3.money.bank-of-america</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D3A5E274-D9C6-4367-8FE2-677947B451AD</string>
+			<string>93CE55EC-3392-4D62-9680-FE10DC179B88</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1072,8 +1056,6 @@
 			sggmB4JyICgHgnIgKAeCciDq4r/k5gYWEJ3y6wAAAABJRU5ErkJg
 			gg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1081,11 +1063,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Capital One</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.capital-one</string>
+			<string>com.nathan.foresttheme3.money.capital-one</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EA66D445-70E8-41E1-84EB-0CEB58BFBD5B</string>
+			<string>D46608F3-88DE-483F-971F-9D3EAB70B479</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1212,8 +1194,6 @@
 			DoblYFgOhuVgWA6G5WAYloNhORiWg9k4eFeW4cjBsBwMy8GwHAzL
 			wbAczCbj/wBzPxYWC1aZpQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1221,11 +1201,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Discover</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.discover</string>
+			<string>com.nathan.foresttheme3.money.discover</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BCD92D8A-2D5B-4375-911F-436B07505C7C</string>
+			<string>D10F28B1-A174-4881-B59A-8AAA69850715</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1369,8 +1349,6 @@
 			QFAcCIoDQXEgKA4ExYGgOBAUB4LiQFAcCILiQFAcCIoDOWL+HwLZ
 			0OnUM+dLAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1378,11 +1356,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Wells Fargo</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.wells-fargo</string>
+			<string>com.nathan.foresttheme3.money.wells-fargo</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>13834926-C2D1-433A-8594-1C09CC15B148</string>
+			<string>839803CD-E3BE-4B8F-8481-3614A07B6D90</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1554,8 +1532,6 @@
 			kQMAcQAgDgAAcQAgDgDEAYCVBSByACAOAMQBgDgAEAcA4gCAIf4f
 			Drh3LV4fz3QAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1563,11 +1539,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Amex</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.amex</string>
+			<string>com.nathan.foresttheme3.money.amex</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>31865AB1-94F7-47C2-A4F8-8691FE3C74DF</string>
+			<string>19497379-7139-42D7-A2F3-550467C48BC5</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1690,8 +1666,6 @@
 			4WAxHCyGg8ViOFgMB4vhYPWfeFaWxc7BYjhYDAeL4WAxHCyGg2Ux
 			/T+NzgpsWhKJGAAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1699,11 +1673,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Robinhood</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.robinhood</string>
+			<string>com.nathan.foresttheme3.money.robinhood</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>033158B0-DFDB-4109-90DD-959CE2179720</string>
+			<string>8898934A-C0A8-4AE2-A1F2-FFDCC3B6AE3C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1809,8 +1783,6 @@
 			yoGgHAjKgaAciMaGsrgqi2DmQFAOBOVAUA4E5UBQDkRb/A85icxG
 			AMGKbQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1818,11 +1790,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Webull</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.webull</string>
+			<string>com.nathan.foresttheme3.money.webull</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B5649C15-B099-41F4-BAEE-0E8E2346B20D</string>
+			<string>0BF188F5-D7E5-43C1-92DA-F57DEA7F939F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1974,8 +1946,6 @@
 			QAAHCOAAARwggAMEcIAADhAI4AABHCCAA7SE+j87gBePhMavlgAA
 			AABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1983,11 +1953,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Coinbase</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.coinbase</string>
+			<string>com.nathan.foresttheme3.money.coinbase</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>DC55DEA4-B2C1-4360-A931-14613C8C4147</string>
+			<string>EA85FB21-28B9-4CA6-A58B-2FBD161C5FCA</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2266,8 +2236,6 @@
 			g4GRg4GRg4GRg4GRg4GRg4GBkYOBkYOBkYPhuwPLyjIwycHAyMHA
 			yMHAyMHAyMHAyMGwzPD/AT0BHyRMSsStAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2275,11 +2243,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Fidelity</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.fidelity</string>
+			<string>com.nathan.foresttheme3.money.fidelity</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5B292E3E-0E4F-4E73-B738-5AC761B41AAA</string>
+			<string>70F392A4-C85A-429B-8B93-682AB688041B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2475,8 +2443,6 @@
 			5BAQ5BAQ5BAQ5BAQ5BAQ5BAQ5BAQ5BD4f4j/A2RJqiVlc2taAAAA
 			AElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2484,11 +2450,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Schwab</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.schwab</string>
+			<string>com.nathan.foresttheme3.money.schwab</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>613C88F8-79D1-4F80-8F17-5E5E64850B5E</string>
+			<string>2CEFA717-63B2-4681-BE25-F4CAAA88CEF3</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2603,8 +2569,6 @@
 			BwrhQCEcKBTCgUI4UAgHCuFAIRwohAOFcKAQDtQvU/8DXaOxs/Mg
 			wFkAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2612,11 +2576,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Credit Karma</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.money.credit-karma</string>
+			<string>com.nathan.foresttheme3.money.credit-karma</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1140A82D-4885-4301-82AA-3562E165A899</string>
+			<string>6495BC88-42ED-4A39-9FE5-64E3084FAF3B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2628,9 +2592,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: Money</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme 2 - Money</string>
+	<string>Forest Theme 3 - Money</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme2.money</string>
+	<string>com.nathan.foresttheme3.money</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -2638,7 +2602,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>53689A3A-6B82-4A79-BF00-5D66CBF0FFED</string>
+	<string>D5BA8CE9-4F39-4ADA-9C0E-B3FC1CE114A8</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

@@ -73,8 +73,6 @@
 			kANADmC0VhZ3ZQEiB4AcAHIAyAEgB4AcAK0sQOQAkANADgAgB4Ac
 			AHKAg+O/6GthSxRmXDYAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -82,11 +80,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Tripsy</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.tripsy</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.tripsy</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D51CC97F-A474-46A2-91B8-123A55C0C7F4</string>
+			<string>03D4D619-6DDD-49E1-B708-146A1B3F2B83</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -179,8 +177,6 @@
 			VRYgcgDIASAHgBwAcgDIAYKM/wEgaufWPYoYqQAAAABJRU5ErkJg
 			gg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -188,11 +184,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Delta</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.delta</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.delta</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F065CF78-043E-4319-8C2E-F30CF944C40B</string>
+			<string>91C7BDBF-E786-4CAA-BA7F-FA84FE87D91A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -296,8 +292,6 @@
 			AwA5AJADADkAkAMAQA4A5ABADmAc+T9caiuKy35q1QAAAABJRU5E
 			rkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -305,11 +299,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Jetstar</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.jetstar</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.jetstar</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>AFD7B5A1-086C-4697-9C38-9DA29C12FA9F</string>
+			<string>D7EEC7F5-9553-4463-A304-614BC4309285</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -431,8 +425,6 @@
 			AjhAAAdIZaUsVLIgcA4QwAECOEAABwjgAAEcIJWVsrArCwLnAAEc
 			IIADBHCAAA4QwAFSl/4fA1clSaDN/rUAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -440,11 +432,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Qantas</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.qantas</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.qantas</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>46DD2F4C-E1A8-4D64-A06A-770161B3B26B</string>
+			<string>A19A4374-44CF-443B-8427-9BE7349D788A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -765,8 +757,6 @@
 			BHIIEMghQCCHAIEcAgQI5BAgkEOAQA4BfzwIVVkBguUQIJBDgEAO
 			AQI5BAjkECCQQ8Azhv8PX5ezw/Qz9ZcAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -774,11 +764,11 @@
 			<key>PayloadDisplayName</key>
 			<string>United</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.united</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.united</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>0A522DD8-6480-4A0D-9A11-7B5E4D0A8FC5</string>
+			<string>2C44A4E7-1E41-431E-8BB2-B2C51C5D64B4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -881,8 +871,6 @@
 			HFARZSjqVpsQnAMCHBDggCDAAQEOCHBAgAMCHBDggAAHBDggwAEB
 			DqjS9T9/Dr9jBFyUkAAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -890,11 +878,11 @@
 			<key>PayloadDisplayName</key>
 			<string>American</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.american</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.american</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>14B8A008-47F8-461C-A5CC-3C7E6014D862</string>
+			<string>C48B0E38-A27A-4034-9641-D4914E77D3C1</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1059,8 +1047,6 @@
 			DAcWhgMLw4GFU1ksbDmwMBxYGA4sLAwHFoYDC8OBhVNZLGw5sDAc
 			WBgOLAwHFoYDC8OBhXWg/wfSt3Rl/MBYKwAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1068,11 +1054,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Southwest</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.southwest</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.southwest</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C532FBE2-2FDA-4674-84D5-71B28CB3C284</string>
+			<string>4D02C8AA-E20B-41F5-8598-5C050209DE5F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1220,8 +1206,6 @@
 			EAkcIoFDJHCIBA6RwCESOEQigUMkcIgEDtH8SaqyIrEcIoFDJHCI
 			BA6RwCESOERZpv8FdLT95pvPUoYAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1229,11 +1213,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Hertz</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.hertz</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.hertz</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>62131814-2577-44F8-8C62-DAC253DE0AB5</string>
+			<string>F251509C-C2F3-4EE8-A7A6-85015469C1D4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1360,8 +1344,6 @@
 			YVUWgJoDADkAkAMAOQCQAwA5AHbxv9x5YbDvJZqTAAAAAElFTkSu
 			QmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1369,11 +1351,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Uber</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.uber</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.uber</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>818F1411-3252-4252-BD26-C7BD7568EBCB</string>
+			<string>927F50B3-3E75-43C4-BDA3-71C2C834D49A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1473,8 +1455,6 @@
 			A0AOADkA5ACQA0RaVxYLjAEiB4AcAHIAyAEgB4AcAHIAyAEgB4Ac
 			AEAOADkA5ABh5H8UdviirY9jjQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1482,11 +1462,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Lyft</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.lyft</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.lyft</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>A640F264-4D1F-48A1-BAF5-3ACC3DA44671</string>
+			<string>38793BB3-A336-4512-971C-603BA3DF6F6A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1626,8 +1606,6 @@
 			VVkAPAcA4gBAHACIAwBxACAOgGX8Dwgd08duZqIyAAAAAElFTkSu
 			QmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1635,11 +1613,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Waze</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.waze</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.waze</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BEB48534-2C00-4A54-B23A-A2D21FC9472E</string>
+			<string>E9BE6754-677C-4C0D-B40B-615CC3AA20A0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1777,8 +1755,6 @@
 			AwfAcgAgDgDEAYA4ABAHAOIAQBwAAOIAQBwAiAMAcQAgDgDEAXCd
 			/wNe7zd56uwY0gAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1786,11 +1762,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Airbnb</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.airbnb</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.airbnb</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>629590AC-1B95-4DD6-B33D-D7B9242AAC5F</string>
+			<string>243709C1-FDF2-4009-9C0F-E42A39A6B365</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1861,8 +1837,6 @@
 			ASAHgBwAcgDIASAHgBwAcgDIAQDkAEfi/6PzxkyID7c1AAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1870,11 +1844,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Booking.com</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.booking-com</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.booking-com</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>80226640-1A26-41B2-91A7-860F8FF425A1</string>
+			<string>35E17344-C25B-45CE-9833-EB9BEE34DE29</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1959,8 +1933,6 @@
 			IMABAQ4IcECAA7JYKYsFxhCcAwIcEOCAAAcEOCDAAQEOCHBAgAMC
 			HBAEOCDAAQEOKIL6L78NG8BDeyE1AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1968,11 +1940,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Expedia</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.expedia</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.expedia</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2A65B314-7137-473B-A17E-E84A9126D9B9</string>
+			<string>07E9606F-38D6-4A71-A0FF-26D169B06956</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2081,8 +2053,6 @@
 			AJADQA4AOQDkAJADQA4AOQDkAAByAMgBIAcoHliVBYgcAHIAyAEg
 			B4AcAHKAMuOP14N3oVAtoE8AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2090,11 +2060,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Hilton Honors</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.hilton-honors</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.hilton-honors</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7D9074CD-3BBB-4613-B6DE-29BBF5AD98D4</string>
+			<string>807B6714-3825-4668-AEA1-B65E925BD025</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2221,8 +2191,6 @@
 			yrLYOVgMB4vhYDEcLIaDxXCw4kv/D449UGctSpmEAAAAAElFTkSu
 			QmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2230,11 +2198,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Marriott Bonvoy</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.travel-and-rides.marriott-bonvoy</string>
+			<string>com.nathan.foresttheme3.travel-and-rides.marriott-bonvoy</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>997C8390-18E8-4BEE-856B-01C2391D1D28</string>
+			<string>C34B7D06-B1CE-43FD-A8C8-74A835AF91F8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2246,9 +2214,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: Travel &amp; Rides</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme 2 - Travel &amp; Rides</string>
+	<string>Forest Theme 3 - Travel &amp; Rides</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme2.travel-and-rides</string>
+	<string>com.nathan.foresttheme3.travel-and-rides</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -2256,7 +2224,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>477F6D02-F337-48E8-A7B6-64E104107F2D</string>
+	<string>68D5E52E-1F7F-4D53-80C8-FAB8377B8328</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

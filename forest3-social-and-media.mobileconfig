@@ -86,8 +86,6 @@
 			AMgBIAeAHAByAJSyAJEDQA4AOQCAHAByAMgBUMoCRA4AOQDkAJAD
 			QA4AOQAY4r9WgjYu63kXtgAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -95,11 +93,11 @@
 			<key>PayloadDisplayName</key>
 			<string>YouTube</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.youtube</string>
+			<string>com.nathan.foresttheme3.social-and-media.youtube</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>29C2F2A7-AF80-4293-9357-1E555C6FA37F</string>
+			<string>8CD4363F-BE1D-4C0B-8194-83717E84E083</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -239,8 +237,6 @@
 			HACIAwBxACAOAMQBgDgAEAcA4gBAHAAA4gBAHACIA1g+YFUWAM8B
 			gDgAEAcA4gBAHACIAwgw/g9/w9u4WSZpjwAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -248,11 +244,11 @@
 			<key>PayloadDisplayName</key>
 			<string>WhatsApp</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.whatsapp</string>
+			<string>com.nathan.foresttheme3.social-and-media.whatsapp</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>CD5EA0A3-8588-4D68-AA19-91687BBA1081</string>
+			<string>77F192CE-5EEE-4DCE-8FC1-658438AACEDF</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -376,8 +372,6 @@
 			w7qyMCsLQOQAQA4A5ABADgDkAEAOILP4fyX45uFZ6qufAAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -385,11 +379,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Messenger</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.messenger</string>
+			<string>com.nathan.foresttheme3.social-and-media.messenger</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9880A248-7615-4734-AAD2-43F5D642FA97</string>
+			<string>C83479AB-D87D-4F85-8C15-BAE798E99864</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -496,8 +490,6 @@
 			KwsLjAGoOQCQAwA5AJADADkAkAMAOQCQAwA5AJADAEAOAOQAQA7g
 			JfI/7pRGY1aylhkAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -505,11 +497,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Instagram</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.instagram</string>
+			<string>com.nathan.foresttheme3.social-and-media.instagram</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B94D050C-F25F-4B7A-8475-B3C3077CD398</string>
+			<string>6DEADE6F-EE02-4259-AA30-49FC9DEADE9D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -631,8 +623,6 @@
 			cQAgDgAAcQAgDgDEAbw+YFUWAMsBgDgAEAcA4gBAHACIA/Ay/gfg
 			3BBpb9tqbQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -640,11 +630,11 @@
 			<key>PayloadDisplayName</key>
 			<string>TikTok</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.tiktok</string>
+			<string>com.nathan.foresttheme3.social-and-media.tiktok</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2FC3BE89-E4EA-423F-A0B0-F67426AC0393</string>
+			<string>8478F493-39D9-4E4A-8771-6E27FCA9E9D3</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -764,8 +754,6 @@
 			186YALQcAMgBgBwAyAGAHADIAQAgBwByACAHAHIAIAcAcgAgB8Az
 			/gkijyEfrMUZJQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -773,11 +761,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Snapchat</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.snapchat</string>
+			<string>com.nathan.foresttheme3.social-and-media.snapchat</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C293A914-EFD7-4D7D-A790-09121834A5F9</string>
+			<string>AEF79D81-5A07-4B77-B753-4BC53D1D8DFE</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -928,8 +916,6 @@
 			kv8Ek8dBMHKAAA4QwAECOEAABwjgAAEcIIADBHCAQAAHCOAAARwg
 			gAN0efo/IQn2MxTaMMEAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -937,11 +923,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Spotify</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.spotify</string>
+			<string>com.nathan.foresttheme3.social-and-media.spotify</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7D85E81F-DF74-4674-A3F1-D451B01A10D3</string>
+			<string>07D4B6D6-9A24-4F6A-B5C1-1E0BC04BF649</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1043,8 +1029,6 @@
 			ADkA5ACQA0AOILGtLD5gDDByAMgBIAeAHAByAMgBIAeAHAByAMgB
 			AOQAkANADvAS+R+pHSoA1C/EAwAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1052,11 +1036,11 @@
 			<key>PayloadDisplayName</key>
 			<string>X</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.x</string>
+			<string>com.nathan.foresttheme3.social-and-media.x</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>764FC185-7CD6-4260-9F04-BBD413AC64E0</string>
+			<string>293CBF49-7FEB-4E21-B319-CF1D68F3B78A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1225,8 +1209,6 @@
 			RA4ERA6EzQPalUVAkgMBkQMBkQMBkQMBkQMBkQNhh+H/AOgMUG9E
 			xtImAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1234,11 +1216,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Pinterest</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.pinterest</string>
+			<string>com.nathan.foresttheme3.social-and-media.pinterest</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>282DB3E8-4776-4747-8C3E-1E07E8AC2C2B</string>
+			<string>6E8EEAE4-CDD5-470E-ADE3-4D23AAADCCE2</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1382,8 +1364,6 @@
 			K1kQWA4QwAECOEAABwjgAAEcoBxbysKpLAgsBwjgAAEcIIADBHCA
 			AA5Qbun/AAjERqP4tskbAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1391,11 +1371,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Threads</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.threads</string>
+			<string>com.nathan.foresttheme3.social-and-media.threads</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>88F1C16F-E7F4-44E5-9A89-9431B677C930</string>
+			<string>A04206FB-175A-4871-98D8-56E4FD30CF3C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1462,8 +1442,6 @@
 			5ADkAOQASlkgcgByAHIAIAcgByAHxI6/ADMUjLq34lALAAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1471,11 +1449,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Facebook</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.facebook</string>
+			<string>com.nathan.foresttheme3.social-and-media.facebook</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2BD82668-5F25-4DB3-BA0F-65DDD941C4A7</string>
+			<string>35F4FCCF-DEEC-4232-A809-249A353BFE68</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1610,8 +1588,6 @@
 			GTl4VZbhkYNhORiWg2E5GJaDYTmYUcb/AeRxoM5YeaXdAAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1619,11 +1595,11 @@
 			<key>PayloadDisplayName</key>
 			<string>BeReal</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.bereal</string>
+			<string>com.nathan.foresttheme3.social-and-media.bereal</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C9269C6E-F577-4FC4-A125-5782C43A3A44</string>
+			<string>C344F42F-603B-4BF6-ABDC-C1CD2B7EA9B2</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1742,8 +1718,6 @@
 			ASIHgBwAcgDIASAHgBwAcgDIASAHgBwAQA4AOQDkAOPI/wFv9m19
 			3f0p+gAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1751,11 +1725,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Nextdoor</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.nextdoor</string>
+			<string>com.nathan.foresttheme3.social-and-media.nextdoor</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EB1D5A91-1B29-4965-B640-EE86FB1BFD1B</string>
+			<string>9B80D94F-F64E-4527-9599-73E6A707BDE8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1816,8 +1790,6 @@
 			ZYHkAOQA5ADkAOQA5ICYtbJ0skByAHIAcgByAHIAckDMWllWZYHk
 			AOQA5ADkAOQA5IB48SvTByu0adgF3AAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1825,11 +1797,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Pandora</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.pandora</string>
+			<string>com.nathan.foresttheme3.social-and-media.pandora</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>170D0C43-CBE1-442A-9190-CE0F8640EF33</string>
+			<string>C64807C3-1DF4-4EE3-9669-D3899F715492</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1902,8 +1874,6 @@
 			AJADQA4AOQDkAJADAMgBIAeAHGDzQFcWIHMAyAEgB4AcAHIAyAE4
 			xn8BHJgBuMZsVNUAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1911,11 +1881,11 @@
 			<key>PayloadDisplayName</key>
 			<string>SoundCloud</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.soundcloud</string>
+			<string>com.nathan.foresttheme3.social-and-media.soundcloud</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>984CA6D9-0332-4DC2-ACCB-3E4D9CA15720</string>
+			<string>3751B135-FBB7-482E-A2C5-3345592A7F7F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1993,8 +1963,6 @@
 			B4AcAHIAyAEgBwCQA0AOADnAYPkfWmPPnIEmyl4AAAAASUVORK5C
 			YII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2002,11 +1970,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Audible</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.audible</string>
+			<string>com.nathan.foresttheme3.social-and-media.audible</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8A8A5839-BEE1-4770-8F5E-E5E92637006E</string>
+			<string>7ECA6B3E-9C89-44F0-A3C3-137F4F3C4C5B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2166,8 +2134,6 @@
 			HCBwZUFgOUAABwjgAIEADhDAAQI4QODKgsBygAAOEMABAjhAAAcI
 			4ACB/qP/AxG2lP7cZeRpAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2175,11 +2141,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Shazam</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.shazam</string>
+			<string>com.nathan.foresttheme3.social-and-media.shazam</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>E90527F1-EBEC-4027-ABE5-7525D6AF8532</string>
+			<string>3DA848CA-0C66-4C47-A7F2-1EB6291FEE20</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2317,8 +2283,6 @@
 			zRPPyrLYcrAYDhbDwWI4WAwHi+FghZn+D4rbZDVAgJvuAAAAAElF
 			TkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2326,11 +2290,11 @@
 			<key>PayloadDisplayName</key>
 			<string>NBA</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.social-and-media.nba</string>
+			<string>com.nathan.foresttheme3.social-and-media.nba</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F819D6D1-3149-4BD8-9EBD-3D3EB2E5BCC0</string>
+			<string>CD5C3407-358C-4FCF-858F-9EF04ABBB745</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2342,9 +2306,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: Social &amp; Media</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme 2 - Social &amp; Media</string>
+	<string>Forest Theme 3 - Social &amp; Media</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme2.social-and-media</string>
+	<string>com.nathan.foresttheme3.social-and-media</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -2352,7 +2316,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>04138CA0-7591-4F76-930D-40AC502212CF</string>
+	<string>80F96AB4-2872-4229-B725-AC0D2B610C4F</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

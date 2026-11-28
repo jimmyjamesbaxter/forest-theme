@@ -161,8 +161,6 @@
 			HAgkBwLJgXiNkJukHyoCJQcCyYFAciCQHAgkBwKB5EAgORBIDgSS
 			A4HkQCA5EEgOBJID8cvE/wMCXa8zUtrvXQAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -170,11 +168,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Uber Eats</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.uber-eats</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.uber-eats</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F4032F31-7B8F-425D-8CCF-FCA5A04EDB20</string>
+			<string>CD0ABB8B-6E43-4563-8979-90F13F3AC8DD</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -253,8 +251,6 @@
 			AJSyAJEDQA4AOQDkAJADQA4AtvkvAiTT2jnB3iYAAAAASUVORK5C
 			YII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -262,11 +258,11 @@
 			<key>PayloadDisplayName</key>
 			<string>DoorDash</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.doordash</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.doordash</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2FFD2796-0043-433A-B360-8B8929B169A9</string>
+			<string>3F9E19D7-DDEB-477F-9403-E36C64937947</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -390,8 +386,6 @@
 			4WAxHCyGg/X8xKuyLHYOFsPBYjhYDAeL4WAxHCyD6f8Bn0AMKp13
 			JxUAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -399,11 +393,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Instacart</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.instacart</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.instacart</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9A9A08F7-55BD-4010-91C1-D06CFE20D541</string>
+			<string>1056A302-DBC7-46DF-A13B-C1BE908F4B3C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -501,8 +495,6 @@
 			5ACQA0AOADmAzZqyaMkCRA4AOQDkAJADQA4AOYDNmrIYlQWIHABy
 			AMgBIAeAHAByAHvxf6IgGkIWYz/lAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -510,11 +502,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Grubhub</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.grubhub</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.grubhub</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5C9EF6D4-2698-4270-AEC3-493774C47336</string>
+			<string>5F8BE428-D444-4E90-8D04-B3B445C31D93</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -623,8 +615,6 @@
 			AAdIYV1ZSDAGgXOAAA4QwAECOEAABwjgAAEcIIADBHCAAA4QCOAA
 			ARwggAO0iPo/QLghgLx2Z5YAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -632,11 +622,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Costco</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.costco</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.costco</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>332685CB-14A6-4484-AD0F-67B7CA25B16E</string>
+			<string>9E159754-1E0D-40DC-ABBE-0EAB0F6DEF18</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -710,8 +700,6 @@
 			B4AcAHIAyAEgB4AcAHIAyAEgB4AcAEAOADkA5ACvDnRlASIHgBwA
 			cgDIASAHgBygwvgfl30SI6sMyBEAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -719,11 +707,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Amazon</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.amazon</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.amazon</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>329FA7F8-0B89-4EB0-BED8-1AEC04151121</string>
+			<string>A7405432-D03F-4FED-BB80-51C153B1851B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -804,8 +792,6 @@
 			IAe4Q4R3/+2sAJEDQA4AOQCAHAByAMgBIAeAHAByAMgBIAeAHABy
 			gI+Y/wKsWdmtMMvaHAAAAABJRU5ErkJggg==
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -813,11 +799,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Walmart</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.walmart</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.walmart</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>AC21D984-C7C0-4FB0-A0B5-AD417957AFC6</string>
+			<string>6A7BD857-DD45-4EFE-B2BC-376703817271</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -967,8 +953,6 @@
 			JA4CywECOEAABwjgAAEcIIADBHCAAA4QCOAAARwggAMEcIAADtDx
 			6/8Bffh8OoY6US4AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -976,11 +960,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Target</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.target</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.target</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1F596DE7-97D4-4336-83FB-899DF0FE67B3</string>
+			<string>38E0CB44-697A-454C-BE41-43B2837042E1</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1131,8 +1115,6 @@
 			BwjgAAEcIIADBHCANlsoCxuMQWA5QAAHCOAAARwggAMEcIAADhDA
 			AQI4QAAHCARwgAAOEMABCqP+Hz4XIIbI0/euAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1140,11 +1122,11 @@
 			<key>PayloadDisplayName</key>
 			<string>eBay</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.ebay</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.ebay</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>4B1EA5E7-0319-444C-9BD4-7E27A3C6C3F4</string>
+			<string>C605606A-70EC-48A2-B948-76DD9A3DE9C7</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1239,8 +1221,6 @@
 			QA4AOQCAHAByAMgBEgdmZQFaDgA5AOQAkANADgA5gMT4Lwqt1qI3
 			br21AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1248,11 +1228,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Etsy</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.etsy</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.etsy</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1C12CCB6-9E2C-410F-8A11-9AFB6499395A</string>
+			<string>FE208986-76BA-4602-9F04-3A96F51A9BF8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1379,8 +1359,6 @@
 			OEAAB8hgpSxMZUHgOUAABwjgAAEcIIADBHCAjKX/B7cchOnz3bs2
 			AAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1388,11 +1366,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Shein</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.shein</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.shein</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5AF60BEE-4443-404D-8CF7-3D01E65CB4E7</string>
+			<string>20880118-4C30-47BB-BFBC-C049931B260D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1601,8 +1579,6 @@
 			FJori1dlMbDkwMDkwMDkwMDkwMDkwMDkwMCuLAaWHBiYHBiYHBgY
 			mBwYmBwYmBwYfzj8f2MsuYg6TIzlAAAAAElFTkSuQmCC
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1610,11 +1586,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Temu</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.temu</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.temu</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1FBEFB5B-A1F3-44DA-B8E6-48744AB7FD2E</string>
+			<string>6C080A92-EB81-47CA-95BD-8E58F8966C25</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1774,8 +1750,6 @@
 			ERwkgoNEcJAIDhKJ4CARHCSCg/TpiVZlSWQ5SAQHieAgERwkgoNE
 			cJB0pv8HqzhOwsDzH/EAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1783,11 +1757,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Yelp</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.yelp</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.yelp</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BA963E22-91D0-455C-9589-FFC2526EFB12</string>
+			<string>6E3AEE35-EAB3-4714-B485-FFD3B949EA4B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1894,8 +1868,6 @@
 			urKYYAwQOQDkAJADQA4AOQDkAJADQA4AOQDkAAByAMgBIAdQkf8A
 			08uqWvPKX5AAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -1903,11 +1875,11 @@
 			<key>PayloadDisplayName</key>
 			<string>McDonald's</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.mcdonald-s</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.mcdonald-s</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>F9995C8B-3C6D-49A3-BECE-C8EBBDEAF747</string>
+			<string>AA20A08B-98AB-43CD-BA93-38111587C0A4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2100,8 +2072,6 @@
 			ZZEsA1MOBkYOBkYOBkYOBkYOBkYOhjwLZdmsLANTDgZGDgZGDgZG
 			DgZGDgZGDob8wv8D+cnvrTGrPS4AAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2109,11 +2079,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Chick-fil-A</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.chick-fil-a</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.chick-fil-a</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C9D7277F-E1F2-47B9-BDCE-CEB5A87B182B</string>
+			<string>C83D38AE-259E-4CB4-8CD8-35B2826C7131</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2293,8 +2263,6 @@
 			F4eDi8PBxeHg4nBwcTi4OBxcHA4uLg4HF4eDi8PB9fzEu7Jc3HJw
 			cTi4OBxcHA4uDgcXh4MrwvT/oM57UGhoF3kAAAAASUVORK5CYII=
 			</data>
-			<key>IgnoreManifestScope</key>
-			<true/>
 			<key>IsRemovable</key>
 			<true/>
 			<key>Label</key>
@@ -2302,11 +2270,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Taco Bell</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme2.food-and-shopping.taco-bell</string>
+			<string>com.nathan.foresttheme3.food-and-shopping.taco-bell</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D1A5752F-73DF-4D95-A2FE-406DFFF56EC5</string>
+			<string>E0BBFEC5-9E89-400A-AAD8-39B0CBDD194D</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2318,9 +2286,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: Food &amp; Shopping</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme 2 - Food &amp; Shopping</string>
+	<string>Forest Theme 3 - Food &amp; Shopping</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme2.food-and-shopping</string>
+	<string>com.nathan.foresttheme3.food-and-shopping</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -2328,7 +2296,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>CCE92CED-C0EB-4E5A-8FDF-BD297EC3391D</string>
+	<string>3509F029-E444-4332-8007-218A5561E9B2</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>
