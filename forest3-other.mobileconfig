@@ -124,9 +124,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8A0CAF5F-3B62-4448-BBBB-CAFB5110C28B</string>
+			<string>864D82AC-9477-4EEE-A968-A3F8CD98BD62</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -199,9 +199,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>3CC79CD4-D118-41E3-84B7-D46197F1103A</string>
+			<string>0A979CB4-A558-494A-ACD8-07FC19681087</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -437,9 +437,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>77E263A9-4065-4EB8-8870-B3A97C904843</string>
+			<string>1A93263C-6ACB-415C-9D87-A821AC311EC0</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -578,9 +578,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8DE411AF-4970-438B-BDD6-5ACA2E925EC1</string>
+			<string>5F835493-B0E9-4E44-98EF-2DF57B20F829</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -838,9 +838,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C09507BC-CE84-4C86-8F27-439CF6A97DC7</string>
+			<string>BD45AC98-E799-463C-A4D6-D0E0E5BC519B</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -971,9 +971,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9C966F0C-8C85-4B20-9029-994BFCDC85DA</string>
+			<string>6E22ACAB-039C-408C-BF03-FF8B48C3C11B</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1032,9 +1032,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B09097A8-3E68-4EE2-92E1-22AF42072368</string>
+			<string>AC1C7806-A29B-4BB8-BD7A-8005990D4EF9</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1212,9 +1212,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C3B7C1BE-3C6C-4D98-B0E8-B39623B9C4AE</string>
+			<string>AA424B08-A975-44FF-B027-D468D2E74337</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1377,9 +1377,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>78F769EF-1291-48DB-BA74-14A893ADE85E</string>
+			<string>DABCDC71-A60F-4F18-B28A-FDAFFB4436E5</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1533,9 +1533,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>92AAB087-FC11-4E21-A191-E7C363EDEA2C</string>
+			<string>8F82F891-D75A-4276-A73D-6804BB047438</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1682,9 +1682,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>FFB3816E-5174-4CB0-B515-8BC837F691B6</string>
+			<string>02A72848-D1BD-4E6B-A076-CF142DCFDFD1</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1807,9 +1807,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>69E326F2-5192-4628-B417-6EF24CA12A21</string>
+			<string>926F15CB-6D41-41E9-BD97-7E6C358D231C</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1964,9 +1964,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>057CF0AA-E6A5-4ADC-866A-003378B264E7</string>
+			<string>E8816B6B-C306-4121-ABE7-89DD7E41F424</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2099,9 +2099,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>D5AA8155-0B1E-40F0-AEC7-08F85D43BE05</string>
+			<string>503BEA3B-A226-41E7-9C9D-D8B7EEE806B0</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2241,9 +2241,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9D1ADA1F-9D1A-4625-938A-73CA99AB01C0</string>
+			<string>47588E81-CD07-4F66-B8A8-CAC7DCF6356E</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2361,9 +2361,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>4CE26DDF-7AFE-4E93-A730-EE062E796FC8</string>
+			<string>07B4503E-0A9C-49ED-9E1D-8C80D0CC5ADE</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2444,9 +2444,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C48B087C-E8FF-4BE7-B404-FF1D6BC44927</string>
+			<string>C6C1A579-F81F-4FED-9B0C-E18EAE62685B</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2615,9 +2615,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>6E1B849A-7262-4CA0-B43A-8832BB66A248</string>
+			<string>B5F69B11-0D31-451E-A7A1-11FEFBFB91D8</string>
 			<key>PayloadVersion</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -2637,8 +2637,8 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>EC1F9B22-8995-4BCA-B478-30689166476A</string>
+	<string>202E9879-DE16-4121-A2CB-182694862CCD</string>
 	<key>PayloadVersion</key>
-	<integer>2</integer>
+	<integer>1</integer>
 </dict>
 </plist>
