@@ -130,7 +130,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>85989E32-ECC4-4D1B-AACE-7ACD258AAE2C</string>
+			<string>C5D771E4-FF48-452C-ADB1-9A407A1CE0F5</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -264,7 +264,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C588F511-0751-4A9B-8909-65027D23AB90</string>
+			<string>2A745BA3-AA51-49E1-A5E0-4CE1F2EA2D72</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -398,7 +398,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EC28484F-C047-4497-948C-0AEFCE7A9678</string>
+			<string>3AE61F7D-FF83-412C-AAF8-E38D5ED291B0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -485,7 +485,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>07191489-2DA3-4D6C-A5BC-83D811631C9B</string>
+			<string>625D965C-6135-48D2-99D1-5BDE996ABFAC</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -572,7 +572,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7FCFAD20-52A3-413C-A366-2A4F1AEA9CFE</string>
+			<string>9D83AD79-2F6D-472F-A06B-81D3BCD5DBF4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -659,7 +659,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>526EDE89-95E8-4D8F-AA74-4B99994872CF</string>
+			<string>6BD65C77-CE92-414E-93F6-9ED3A89D16AD</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -747,7 +747,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>179087FC-EB0B-45A0-BB9E-9E44941F5562</string>
+			<string>01EF2066-6066-41BD-ACA2-617640F631B7</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -835,7 +835,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>1C318B39-B1A0-44E8-BE21-E882FCFD668C</string>
+			<string>94CFFEB9-616D-491F-9199-A71414CF83A0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -923,7 +923,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>FE09CBE0-6602-4178-AAF7-F3C053A0B526</string>
+			<string>DAC5E06B-8F50-4ABA-A9BB-F00C5C1923DC</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1087,7 +1087,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2ABDE26E-043D-47E6-9C33-30DA2EBB6635</string>
+			<string>B05BC01F-B06E-470D-AF21-2CBC959B1D68</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1251,7 +1251,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>7EE1ECB7-61DA-479B-A4A6-82B988D32DD3</string>
+			<string>54EAD076-0902-4920-968E-441ADB4A11C8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1415,7 +1415,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>199C5834-AACB-4C94-9743-E305ABE3B869</string>
+			<string>58BA1AD1-6E2C-4059-B721-D085C6E9B0AE</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1437,7 +1437,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>BF064C81-EDFC-40C5-83F3-266C020E3C69</string>
+	<string>8BDEDC8B-4B3A-4A55-A370-462073E33B65</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>
