@@ -128,13 +128,13 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C1BE53B0-D8E6-486A-88DB-A573FD687D2F</string>
+			<string>1F893735-2BFB-48AC-B87A-78F824D03700</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>clock-alarm://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Clock</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -260,9 +260,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EABE494E-AA72-4A73-999D-5DB941DC57EE</string>
+			<string>FE3EE4D1-57F1-46D8-B136-B2B2BC6041BE</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -392,9 +392,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>3CB7AABF-C4E9-45C4-B6C7-95E5742723B3</string>
+			<string>2F6C9782-6B43-4124-9510-B5B418D9705D</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -477,9 +477,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>FACA59DF-13A0-408F-9D5D-CD98CA50F307</string>
+			<string>7CC3D135-79EE-4123-9DDD-7300BF08A0A5</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -562,9 +562,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>E08602AF-65B2-4215-9D21-154029C0F381</string>
+			<string>0C8F8B05-0855-4A0C-91D0-81837BF499AD</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -647,9 +647,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>61FD1F77-AD6F-4A78-A0CE-E4AD861A1B7D</string>
+			<string>BE633BC4-92E2-4833-9051-B76957627CE2</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -733,13 +733,13 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>59D461E1-D99D-4A6C-8130-11DC7FAFA401</string>
+			<string>2CCB54EF-BD51-4A00-8591-4BCAE13210F2</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>com.apple.home://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Home</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -819,9 +819,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>86389201-B47C-4E96-AB4F-C5B7F22A166D</string>
+			<string>1D4C6110-331E-4DA7-AA4B-4ED92C8A4328</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -905,9 +905,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2C4879E3-AA14-4B51-BD3B-0282241E6F30</string>
+			<string>91AA38D5-9ACB-405A-975D-4D9915B58BBA</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1067,13 +1067,13 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9982831B-04A9-4EF8-89F9-A98F90604CB3</string>
+			<string>B25671C7-149C-4102-AF65-94E83B22913B</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>spotify://</string>
+			<string>shortcuts://run-shortcut?name=Open%20Spotify</string>
 		</dict>
 		<dict>
 			<key>FullScreen</key>
@@ -1229,9 +1229,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5610832F-14DB-4BE4-9E01-70B8869330DD</string>
+			<string>D9DED63A-E6CD-4F37-AEF3-72320C3E60AA</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1391,9 +1391,9 @@
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>B419BBA7-88D7-4EBA-A29B-4E3724183A9E</string>
+			<string>BA5AB717-9576-454C-8B8D-EEE06CE5022B</string>
 			<key>PayloadVersion</key>
-			<integer>1</integer>
+			<integer>2</integer>
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
@@ -1413,8 +1413,8 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>E9024C5E-AD3C-4554-B799-387115C812AB</string>
+	<string>358E57E3-8B52-460A-8F66-E6A0B8291574</string>
 	<key>PayloadVersion</key>
-	<integer>1</integer>
+	<integer>2</integer>
 </dict>
 </plist>
