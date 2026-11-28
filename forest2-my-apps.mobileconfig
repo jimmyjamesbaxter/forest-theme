@@ -6,7 +6,7 @@
 	<array>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAHTElE
@@ -69,11 +69,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Square Appointments</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.square-appointments</string>
+			<string>com.nathan.foresttheme2.my-apps.square-appointments</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>408D682B-FF92-4AF3-9514-3A980F15CDD1</string>
+			<string>5469ACD3-7304-4D2C-9BDC-817EF95F190F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -83,7 +83,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUnUlE
@@ -233,11 +233,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Grok</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.grok</string>
+			<string>com.nathan.foresttheme2.my-apps.grok</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8575F6ED-5468-42FB-87F4-B8FDA6B6F77D</string>
+			<string>EC04B25D-007E-47E0-ABE3-D13820E85982</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -247,7 +247,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAUTklE
@@ -395,11 +395,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Grok Bot</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.grok-bot</string>
+			<string>com.nathan.foresttheme2.my-apps.grok-bot</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>EBF6064E-C531-4ACE-BB71-26B390425410</string>
+			<string>652C5316-B494-4F54-8959-718F203C1483</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -409,7 +409,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAzH0lE
@@ -760,11 +760,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Starbucks</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.starbucks</string>
+			<string>com.nathan.foresttheme2.my-apps.starbucks</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>9320B6BD-82E1-4031-B7E2-FBD9E98ABF72</string>
+			<string>8EF551DE-32E9-4F3E-BFCC-4B86CB90E22A</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -774,7 +774,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAeRklE
@@ -988,11 +988,11 @@
 			<key>PayloadDisplayName</key>
 			<string>CVS</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.cvs</string>
+			<string>com.nathan.foresttheme2.my-apps.cvs</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>46E753D8-6807-4BAF-B0DD-BFE19EF41708</string>
+			<string>BE838E98-099A-4239-9C62-74DF4A3E851B</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1002,7 +1002,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAKtElE
@@ -1087,11 +1087,11 @@
 			<key>PayloadDisplayName</key>
 			<string>MyChart</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.mychart</string>
+			<string>com.nathan.foresttheme2.my-apps.mychart</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>3D4384D6-5010-45E7-BF0A-D38164FC7381</string>
+			<string>1CB4A806-04D2-4609-983B-AADDEF142CDD</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1101,7 +1101,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAc30lE
@@ -1305,11 +1305,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Claude</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.claude</string>
+			<string>com.nathan.foresttheme2.my-apps.claude</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>8F32AD26-9238-40A2-B599-5EC5A2C53843</string>
+			<string>739EF883-2B93-48B1-81EF-09BCB878B5E4</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1319,7 +1319,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAaE0lE
@@ -1505,11 +1505,11 @@
 			<key>PayloadDisplayName</key>
 			<string>ChatGPT</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.chatgpt</string>
+			<string>com.nathan.foresttheme2.my-apps.chatgpt</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C2A4B6EB-E68C-46B8-8DB3-36F6E6AB1724</string>
+			<string>30B47DB8-E05B-4BDE-ACB3-E00CB3B3ECDF</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1519,7 +1519,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAU8ElE
@@ -1671,11 +1671,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Caesars Sportsbook</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.caesars-sportsbook</string>
+			<string>com.nathan.foresttheme2.my-apps.caesars-sportsbook</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>5E22C18B-9AA3-4D8F-9918-C153F5F946EC</string>
+			<string>B30AF7E2-E2C5-44C5-8BE6-9DA076DE1E8C</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1685,7 +1685,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAb7klE
@@ -1883,11 +1883,11 @@
 			<key>PayloadDisplayName</key>
 			<string>DraftKings</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.draftkings</string>
+			<string>com.nathan.foresttheme2.my-apps.draftkings</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>55429D57-7220-4D81-B5CB-FD0B0AE70CAD</string>
+			<string>43F6CC96-E9BB-4FEE-B696-A2826756B3D9</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -1897,7 +1897,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAWjElE
@@ -2060,11 +2060,11 @@
 			<key>PayloadDisplayName</key>
 			<string>FanDuel</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.fanduel</string>
+			<string>com.nathan.foresttheme2.my-apps.fanduel</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>62C9CF64-C9F6-4977-B124-CAC857EB28D4</string>
+			<string>F7901198-FFA1-4580-9384-4AFD9C1627C0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2074,7 +2074,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAIfUlE
@@ -2145,11 +2145,11 @@
 			<key>PayloadDisplayName</key>
 			<string>ESPN</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.espn</string>
+			<string>com.nathan.foresttheme2.my-apps.espn</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>CD112FAD-A7F5-40F8-AD4E-796220966858</string>
+			<string>BDD83EA0-104E-484B-91F4-095C4DCA8FC3</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2159,7 +2159,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAVA0lE
@@ -2312,11 +2312,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Fandango</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.fandango</string>
+			<string>com.nathan.foresttheme2.my-apps.fandango</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>BB6B186B-77CA-46D7-B820-E26B58C95948</string>
+			<string>4C883128-055F-4EB4-91DB-01161C4E5ADE</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2326,7 +2326,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAXJUlE
@@ -2493,11 +2493,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Xeal</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.xeal</string>
+			<string>com.nathan.foresttheme2.my-apps.xeal</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>C18A165C-3BC6-471A-A266-AC9FB6AACE76</string>
+			<string>0D40D1E9-4CFF-4703-A5FB-60F902AA4328</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2507,7 +2507,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAQ50lE
@@ -2633,11 +2633,11 @@
 			<key>PayloadDisplayName</key>
 			<string>IPTVX</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.iptvx</string>
+			<string>com.nathan.foresttheme2.my-apps.iptvx</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>2DE69598-40D8-43DB-8B5D-14433CA6D556</string>
+			<string>801C4ED2-FB70-4842-B4EA-040C20F5B4C8</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2647,7 +2647,7 @@
 		</dict>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAT7klE
@@ -2793,11 +2793,11 @@
 			<key>PayloadDisplayName</key>
 			<string>Xbox</string>
 			<key>PayloadIdentifier</key>
-			<string>com.nathan.foresttheme.my-apps.xbox</string>
+			<string>com.nathan.foresttheme2.my-apps.xbox</string>
 			<key>PayloadType</key>
 			<string>com.apple.webClip.managed</string>
 			<key>PayloadUUID</key>
-			<string>0ADC46A2-DAF1-4F3E-B3A7-E2385AD322CE</string>
+			<string>04D2B48E-17D5-4EFE-A04E-D289984EC092</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>Precomposed</key>
@@ -2809,9 +2809,9 @@
 	<key>PayloadDescription</key>
 	<string>Forest icons: My Apps</string>
 	<key>PayloadDisplayName</key>
-	<string>Forest Theme - My Apps</string>
+	<string>Forest Theme 2 - My Apps</string>
 	<key>PayloadIdentifier</key>
-	<string>com.nathan.foresttheme.my-apps</string>
+	<string>com.nathan.foresttheme2.my-apps</string>
 	<key>PayloadOrganization</key>
 	<string>Nathan</string>
 	<key>PayloadRemovalDisallowed</key>
@@ -2819,7 +2819,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>5758C186-1D29-443E-A078-C4C11E4445AB</string>
+	<string>A02A0338-47A1-4BCB-86FE-73A7364C07AD</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>
